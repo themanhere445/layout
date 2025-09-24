@@ -1,0 +1,38 @@
+
+html, body { height: 100%; margin: 0; padding: 0; }
+
+.container {
+    height: 100%;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 10px 40% 20% 35% 5%;   
+   grid-template-rows: 10% 35% 20% 20% 10% ;
+}
+
+h1{
+    background-color: rgba(53, 255, 39, 0.441)   ; 
+    font-size: 30px;
+    grid-column: 2/4;  
+    grid-row: 2/5;  
+}
+
+h2{
+    background-color: rgba(248, 255, 49, 0.47);
+    font-size: 30px;
+    grid-column: 4/5;
+    grid-row: 2/5;
+}
+
+header{
+    background-color: rgba(169, 49, 255, 0.47);
+    font-size: 60px;
+    grid-column: 1/6;
+    grid-row: 1/2;
+}
+
+footer{
+    background-color: rgba(255, 49, 228, 0.47);
+    font-size: 60px;
+    grid-column: 1/6;
+    grid-row: 5/6;
+}
